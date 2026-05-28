@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <meta charset="utf-8" />
+    <title>Weather App</title>
+     <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <!-- The Upper Box -->
+      <div id="outputs" class="main-box">
+       <div id="main-details" hidden> 
+        <section id="selected-city">
+          <p id="location"></p>
+        </section>
+
+        <section id="weather-container">
+          <p id="main-temperature"></p>
+
+          <div class="icon">
+            <img id="weather-icon">
+            <p id="weather-main"></p>
+          </div> 
+        </section>
+       </div> 
+        
+        <!-- Extra details about the weather -->
+       <div id="weather-details"> 
+        <section id="humdity-container">
+          <p id="humidity"></p>
+          <p id="feels-like"></p>
+        </section>
+
+        <section id="wind-action">
+          <div>
+            <p id="wind"></p>
+            <p id="wind-gust"></p>
+          </div>  
+
+          <div id="wind-direction-picture" hidden>
+            <div id="up" class="marker"></div>
+            <div id="down" class="marker"></div>
+            <div id="left" class="marker"></div>
+            <div id="right" class="marker"></div>
+            <div id="windhand">
+              <div id="wind-arrow">
+              </div>  
+            </div>  
+          </div>  
+        </section>
+       </div>
+       
+       <div>
+        <img id="loading-image" src="./extra-assets/tube-spinner.svg" hidden/>
+       </div>
+      </div>
+      
+      <!-- The Lower Box -->
+      <div id="info-inputs" class="main-box">
+        <label for="cities">WEATHER FOR:</label>
+       <div id="clickables"> 
+        <select id="cities">
+          <option value=""></option>
+          <option value="newyork">New York</option>
+          <option value="losangeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="paris">Paris</option>
+          <option value="tokyo">Tokyo</option>
+          <option value="london">London</option>
+        </select>
+
+        <button id="get-weather-btn" type="button">Get Weather</button>
+      </div>
+     </div>
+    
+    </main>
+
+ <script src="script.js"></script> 
+  </body>
+</html>
